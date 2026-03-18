@@ -16,21 +16,29 @@
 
 - PascalCase 사용
 
-`function UserCard() {}`
+```
+  function UserCard() {}
+```
 
 ### 3. 상수
 
 - UPPER_SNAKE_CASE 사용
 
-`const MAX_COUNT = 10;`
+```
+  const MAX_COUNT = 10;
+```
 
 ### 4. boolean 변수
 
 - is / has / can prefix 사용
 
-`const isLoading = true;`
-`const hasError = false;`
+```
+  const isLoading = true;
+  const hasError = false;
+```
 
 ### 🚫 Anti-pattern
-`const username = '';`
-`const USERname = '';`
+```
+  const username = '';
+  const USERname = '';
+```
