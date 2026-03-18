@@ -7,10 +7,11 @@
 
 - camelCase 사용
 
-`const userName = 'harim';`
+```
+const userName = 'harim';
 
-`function getUserInfo() {}`
-
+function getUserInfo() {}
+```
 ### 2. 컴포넌트
 
 - PascalCase 사용
